@@ -182,14 +182,15 @@ DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identi
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yunusemrecskn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunusemrecskn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yunusemrecskn&theme=tokyonight" />
+</p>
+<p align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yunusemrecskn&theme=tokyonight" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yunusemrecskn&theme=tokyonight" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yunusemrecskn&theme=tokyonight" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yunusemrecskn&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yunusemrecskn&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 <!-- Footer -->
