@@ -133,6 +133,8 @@ DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identi
 
 | Year | Project | Stack |
 |:---:|---|---|
+| 2026 | [crisis-lab-dp-greedy](https://github.com/yunusemrecskn/crisis-lab-dp-greedy) — dynamic programming vs. greedy | Python |
+| 2026 | [cache-simulator](https://github.com/yunusemrecskn/cache-simulator) — multi-level CPU cache simulator | Java |
 | 2026 | [ddpm-diffusion-mnist](https://github.com/yunusemrecskn/ddpm-diffusion-mnist) — diffusion model on MNIST | PyTorch |
 | 2026 | [graph-search-algorithms](https://github.com/yunusemrecskn/graph-search-algorithms) — search algorithm visualizer | Python · Tkinter |
 | 2026 | [hotel-booking-cancellation-prediction](https://github.com/yunusemrecskn/hotel-booking-cancellation-prediction) — ML classification | Python · scikit-learn |
