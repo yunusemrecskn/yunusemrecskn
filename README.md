@@ -75,7 +75,7 @@ Data-oriented, modular **2D game engine** in C++17 — ECS (EnTT), batched OpenG
 <td valign="top">
 
 ### 🪙 [MyEngine Platformer Demo](https://github.com/yunusemrecskn/myengine-platformer-demo)
-Coin-collecting platformer demo project for MyEngine2D (menu, level, game-over scenes, tilemap sample).
+Coin-collecting platformer demo project for MyEngine2D (menu, levels, collectibles).
 
 `MyEngine2D` `C++` `Game Dev`
 
