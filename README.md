@@ -50,121 +50,41 @@ public class YunusEmre
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 MyEngine2D <sub>· graduation project (team of 2) · private</sub>
-Data-oriented, modular **2D game engine** in C++17 — ECS (EnTT), batched OpenGL renderer with Vulkan/Metal back-ends, Box2D physics, ImGui editor, JSON scenes, export pipeline. Showcase game: *Son Fener*.
+### 🎮 [MyEngine2D](https://github.com/yunusemrecskn/myengine2d) <sub>· graduation project (team of 2)</sub>
+Data-oriented, modular **2D game engine** in C++17 — ECS (EnTT), batched OpenGL renderer with Vulkan/Metal back-ends, Box2D physics, ImGui editor, JSON scenes, export pipeline.
 
 `C++17` `ECS` `OpenGL` `Box2D` `ImGui`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ [procx — Process Manager](https://github.com/yunusemrecskn/os-term-project-c)
-Linux process manager shared across terminals: `fork/exec`, POSIX shared memory, named semaphores, monitor thread, signals.
+### 🏮 [Son Fener](https://github.com/yunusemrecskn/son-fener)
+2D platformer built with MyEngine2D — the showcase game of the graduation project.
 
-`C` `Linux` `POSIX IPC` `pthreads`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🏨 [Hotel Booking Cancellation Prediction](https://github.com/yunusemrecskn/hotel-booking-cancellation-prediction)
-Six ML models on 119k bookings, hyper-parameter tuning, feature selection, PCA and a live demo app.
-
-`Python` `scikit-learn` `pandas` `Jupyter`
-
-</td>
-<td valign="top">
-
-### 🧠 [Ensemble Diversity on Fashion-MNIST](https://github.com/yunusemrecskn/fashion-mnist-ensemble-learning)
-35 trained CNNs to test whether ensemble gains come from error diversity — seeds vs. bootstrap, full verification script.
-
-`PyTorch` `Deep Learning` `Statistics`
+`MyEngine2D` `C++` `Game Design`
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-### 🌐 [3D Portfolio Website](https://github.com/yunusemrecskn/portfolio-website)
-Multi-page portfolio with a hand-built Three.js desk scene — [live here](https://yunus-emre-coskun.vercel.app).
+### 🪙 [MyEngine Platformer Demo](https://github.com/yunusemrecskn/myengine-platformer-demo)
+Coin-collecting platformer demo project for MyEngine2D (menu, levels, collectibles).
 
-`Three.js` `Vite` `JavaScript`
-
-</td>
-<td valign="top">
-
-### 👾 [Pac-Man: Human vs. AI](https://github.com/yunusemrecskn/ai-pacman-web)
-Browser Pac-Man with a utility-based AI agent that plays the same seeded levels as the human player.
-
-`JavaScript` `AI Agents` `Canvas`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🧭 [Graph Search Visualizer](https://github.com/yunusemrecskn/graph-search-algorithms)
-Step-by-step UCS, IDS, bidirectional, A*, SMA* and RBFS with live fringe tables.
-
-`Python` `Tkinter` `Algorithms`
+`MyEngine2D` `C++` `Game Dev`
 
 </td>
 <td valign="top">
-
-### 🌫️ [Diffusion Model on MNIST](https://github.com/yunusemrecskn/ddpm-diffusion-mnist)
-DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identical noise.
-
-`PyTorch` `Generative AI`
 
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>📂 All projects by year</b></summary>
-<br/>
-
-| Year | Project | Stack |
-|:---:|---|---|
-| 2026 | [crisis-lab-dp-greedy](https://github.com/yunusemrecskn/crisis-lab-dp-greedy) — dynamic programming vs. greedy | Python |
-| 2026 | [cache-simulator](https://github.com/yunusemrecskn/cache-simulator) — multi-level CPU cache simulator | Java |
-| 2026 | [ddpm-diffusion-mnist](https://github.com/yunusemrecskn/ddpm-diffusion-mnist) — diffusion model on MNIST | PyTorch |
-| 2026 | [graph-search-algorithms](https://github.com/yunusemrecskn/graph-search-algorithms) — search algorithm visualizer | Python · Tkinter |
-| 2026 | [hotel-booking-cancellation-prediction](https://github.com/yunusemrecskn/hotel-booking-cancellation-prediction) — ML classification | Python · scikit-learn |
-| 2026 | [fashion-mnist-ensemble-learning](https://github.com/yunusemrecskn/fashion-mnist-ensemble-learning) — ensemble diversity study | PyTorch |
-| 2026 | [ai-pacman-web](https://github.com/yunusemrecskn/ai-pacman-web) — Pac-Man with a utility-based AI | JavaScript |
-| 2026 | [btree-and-radix-sort](https://github.com/yunusemrecskn/btree-and-radix-sort) — B-tree indexing & bulk loading | Python |
-| 2026 | [sorting-and-sjn-scheduling](https://github.com/yunusemrecskn/sorting-and-sjn-scheduling) — sorting & SJN benchmark | Python |
-| 2026 | [ai-robot-vacuum-agent](https://github.com/yunusemrecskn/ai-robot-vacuum-agent) — intelligent agent simulation | Python · Tkinter |
-| 2026 | [portfolio-website](https://github.com/yunusemrecskn/portfolio-website) — 3D portfolio | Three.js · Vite |
-| 2026 | [logisim-cpu-design](https://github.com/yunusemrecskn/logisim-cpu-design) — processor design | Logisim |
-| 2026 | [godot-2d-playground](https://github.com/yunusemrecskn/godot-2d-playground) — first steps in Godot | GDScript |
-| 2025 | [country-info-app](https://github.com/yunusemrecskn/country-info-app) — country search with REST Countries API | JavaScript |
-| 2025 | [os-term-project-c](https://github.com/yunusemrecskn/os-term-project-c) — multi-terminal process manager | C · POSIX |
-| 2025 | [stm32-distance-meter](https://github.com/yunusemrecskn/stm32-distance-meter) — ultrasonic distance meter | C · STM32 |
-| 2025 | [chess-client-server-java](https://github.com/yunusemrecskn/chess-client-server-java) — online chess | Java · JavaFX · Sockets |
-| 2025 | [network-programming-labs](https://github.com/yunusemrecskn/network-programming-labs) — socket labs | Java |
-| 2025 | [treasure-hunt-java](https://github.com/yunusemrecskn/treasure-hunt-java) — data-structures game | Java · Swing |
-| 2025 | [space-shooter-pygame](https://github.com/yunusemrecskn/space-shooter-pygame) — arcade shooter | Python · Pygame |
-| 2025 | [java-socket-chat](https://github.com/yunusemrecskn/java-socket-chat) — multi-client chat | Java · Sockets |
-| 2024 | [mini-desktop-search-engine](https://github.com/yunusemrecskn/mini-desktop-search-engine) — BST search engine | Java · Swing |
-| 2023 | [cpp-oop-projects](https://github.com/yunusemrecskn/cpp-oop-projects) — complex-number linear algebra & OOP | C++ |
-| 2023 | [othello-game-java](https://github.com/yunusemrecskn/othello-game-java) — Othello / Reversi | Java |
-| 2023 | [java-programming-labs](https://github.com/yunusemrecskn/java-programming-labs) — two semesters of Java labs | Java |
-| 2023 | [c-matrix-library](https://github.com/yunusemrecskn/c-matrix-library) — matrix & statistics library | C |
-| 2022 | [c-programming-labs](https://github.com/yunusemrecskn/c-programming-labs) — weekly C labs | C |
-| 2022 | [android-geofencing-app](https://github.com/yunusemrecskn/android-geofencing-app) — geofence notifications | Java · Android |
-| 2022 | [stock-management-java](https://github.com/yunusemrecskn/stock-management-java) — inventory app | Java · Swing · MySQL |
-| 2022 | [python-opencv-practice](https://github.com/yunusemrecskn/python-opencv-practice) — first CV experiments | Python · OpenCV |
-
-</details>
 
 ---
 
