@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/yunusemrecskn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Backend+Developer+%E2%80%94+C%23+%2F+.NET+%C2%B7+Java;Building+a+data-oriented+2D+game+engine+in+C%2B%2B;Final-year+Computer+Engineering+student;TEKNOFEST+2023+%E2%80%94+6th+in+Turkey" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Backend+Developer+%E2%80%94+C%23+%2F+.NET+%C2%B7+Java;Built+CrowEngine%2C+a+2D%2F3D+game+engine+in+C%2B%2B;Final-year+Computer+Engineering+student;TEKNOFEST+2023+%E2%80%94+6th+in+Turkey" alt="Typing SVG" />
   </a>
 </p>
 
@@ -26,7 +26,7 @@ public class YunusEmre
     public string Location   => "Istanbul, Türkiye";
     public string Education  => "B.Sc. Computer Engineering @ Fatih Sultan Mehmet Vakıf University (final year)";
     public string[] Focus    => new[] { "Backend & REST APIs", "C# / .NET", "Java", "Databases", "Systems & game engines" };
-    public string Building   => "MyEngine2D — a data-oriented, modular 2D game engine in C++17 (graduation project)";
+    public string Building   => "CrowEngine — a data-oriented, modular 2D/2.5D/3D game engine in C++17 (graduation project)";
     public string Currently  => "Turkcell 'Gençlere Yatırım, Geleceğe Yazılım 5.0' — 1 of 35 selected from ~5,000";
     public bool   OpenToWork => true;
 }
@@ -56,10 +56,10 @@ public class YunusEmre
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 MyEngine2D <sub>· graduation project (team of 2) · private</sub>
-Data-oriented, modular **2D game engine** in C++17 — ECS (EnTT), batched OpenGL renderer with Vulkan/Metal back-ends, Box2D physics, ImGui editor, JSON scenes, export pipeline. Showcase game: *Son Fener*.
+### 🎮 [CrowEngine](https://github.com/yunusemrecskn/crowengine) <sub>· graduation project (team of 2)</sub>
+Data-oriented, modular **2D / 2.5D / 3D game engine** and visual editor in C++17 — ECS (EnTT), OpenGL/Vulkan/Metal rendering, Box2D and Jolt physics, C++ script hot reload, game export. Three example games. [Video](https://github.com/yunusemrecskn/crowengine#tanıtım-videosu) · [Download](https://github.com/yunusemrecskn/crowengine/releases/tag/v5.2.0)
 
-`C++17` `ECS` `OpenGL` `Box2D` `ImGui`
+`C++17` `ECS` `Vulkan` `OpenGL` `Jolt` `ImGui`
 
 </td>
 <td width="50%" valign="top">
@@ -133,6 +133,9 @@ DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identi
 
 | Year | Project | Stack |
 |:---:|---|---|
+| 2026 | [crowengine](https://github.com/yunusemrecskn/crowengine) — 2D/2.5D/3D game engine & editor (graduation project) | C++ |
+| 2026 | [son-fener](https://github.com/yunusemrecskn/son-fener) — 2D platformer made with CrowEngine | C++ |
+| 2026 | [myengine-platformer-demo](https://github.com/yunusemrecskn/myengine-platformer-demo) — early engine demo | C++ |
 | 2026 | [crisis-lab-dp-greedy](https://github.com/yunusemrecskn/crisis-lab-dp-greedy) — dynamic programming vs. greedy | Python |
 | 2026 | [cache-simulator](https://github.com/yunusemrecskn/cache-simulator) — multi-level CPU cache simulator | Java |
 | 2026 | [ddpm-diffusion-mnist](https://github.com/yunusemrecskn/ddpm-diffusion-mnist) — diffusion model on MNIST | PyTorch |
