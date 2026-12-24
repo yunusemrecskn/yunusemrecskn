@@ -134,8 +134,6 @@ DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identi
 | Year | Project | Stack |
 |:---:|---|---|
 | 2026 | [crowengine](https://github.com/yunusemrecskn/crowengine) — 2D/2.5D/3D game engine & editor (graduation project) | C++ |
-| 2026 | [son-fener](https://github.com/yunusemrecskn/son-fener) — 2D platformer made with CrowEngine | C++ |
-| 2026 | [myengine-platformer-demo](https://github.com/yunusemrecskn/myengine-platformer-demo) — early engine demo | C++ |
 | 2026 | [crisis-lab-dp-greedy](https://github.com/yunusemrecskn/crisis-lab-dp-greedy) — dynamic programming vs. greedy | Python |
 | 2026 | [cache-simulator](https://github.com/yunusemrecskn/cache-simulator) — multi-level CPU cache simulator | Java |
 | 2026 | [ddpm-diffusion-mnist](https://github.com/yunusemrecskn/ddpm-diffusion-mnist) — diffusion model on MNIST | PyTorch |
@@ -148,7 +146,6 @@ DDPM with a U-Net trained from scratch; epoch-1 vs. epoch-10 samples with identi
 | 2026 | [ai-robot-vacuum-agent](https://github.com/yunusemrecskn/ai-robot-vacuum-agent) — intelligent agent simulation | Python · Tkinter |
 | 2026 | [portfolio-website](https://github.com/yunusemrecskn/portfolio-website) — 3D portfolio | Three.js · Vite |
 | 2026 | [logisim-cpu-design](https://github.com/yunusemrecskn/logisim-cpu-design) — processor design | Logisim |
-| 2026 | [godot-2d-playground](https://github.com/yunusemrecskn/godot-2d-playground) — first steps in Godot | GDScript |
 | 2025 | [country-info-app](https://github.com/yunusemrecskn/country-info-app) — country search with REST Countries API | JavaScript |
 | 2025 | [os-term-project-c](https://github.com/yunusemrecskn/os-term-project-c) — multi-terminal process manager | C · POSIX |
 | 2025 | [stm32-distance-meter](https://github.com/yunusemrecskn/stm32-distance-meter) — ultrasonic distance meter | C · STM32 |
